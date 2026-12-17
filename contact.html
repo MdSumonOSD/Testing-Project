@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.css" integrity="sha512-x9WwyMYBnlXMNQ6kQ/Lyzu1NqIhLQKL5Oq6xByfXuRj7s9CskyCbLv/1IjqzJmXwFXWr0ov6jBV7Qbc0hh9nHg==" crossorigin="anonymous" referrerpolicy="no-referrer">
+    <link rel="stylesheet" href="style.css">
+    <title>Tesla lining Peace</title>
+    <link rel="stylesheet" href="responsive.css">
+    <link rel="icon" href="favicon.png" type="head icon">
+</head>
+<body>
+    <header>
+        <div class="navbar">
+            <div class="logo">
+                <a href="#">cheack more</a>
+            </div>
+            <div class="navbar__link">
+                <ul class="link">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="card.html">About</a></li>
+                    <li><a href="services.html">Services</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </div>
+            <div class="navbar__btn">
+                <a class="btn" href="#">Get Started</a>
+            </div>
+            <div class="navbar__icon">
+                <i class="fa-solid fa-bars"></i>
+            </div>
+        </div>
+    </header>
+
+    <form action="" method="post">
+        <div class="card">
+            <h1>Provide information</h1>
+            <div class="grid">
+                <div class="field">
+                    <svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4-4-6 8-6s8 2 8 6"/></svg>
+                    <input type="text" placeholder="First name">
+                </div>
+
+                <div class="field">
+                    <svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 4-6 8-6s8 2 8 6"/></svg>
+                    <input type="text" placeholder="Last name">
+                </div>
+
+                <div class="field">
+                    <svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14"rx="2"/><path d="M3 7l9 6 9-6"/></svg>
+                    <input type="email" placeholder="Email">
+                </div>
+
+                <div class="field">
+                    <svg viewBox="0 0 24 24"><rect x="5" y="11" width="14" height="10"rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg>
+                    <input type="password" placeholder="password">
+                </div>
+            </div>
+
+            <button type="button">
+                <svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.3-4.3"/></svg>
+                Search
+            </button>
+        </div>
+    </form>
+
+    <script>
+        const toggleBtn = document.querySelector('.navbar__icon')
+        const toggleBtnIcon = document.querySelector('.navbar__icon i')
+        const dropDownMenu = document.querySelector('.dropdown_menu')
+
+        toggleBtn.onclick = function () {
+            dropDownMenu.classList.navbar__icon('open');
+            const iOpen = dropDownMenu.classList.contains('open');
+
+            toggleBtnIcon.classList = isOpen
+            ? 'fa-solid fa-xmark'
+            : 'fa-solid fa-bars'
+        }
+
+    </script>
+</body>
+</html>

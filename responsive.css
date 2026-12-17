@@ -1,0 +1,86 @@
+@media screen and (max-width: 992px) {
+    .navbar .navbar__link,
+    .navbar .link,
+    .navbar .navbar__btn {
+        display: none;
+    }
+
+    .navbar__icon {
+        display: block;
+        margin-left: 70px;
+    }
+
+    .dropdown-menu, li {
+        display: block;
+    }
+
+    .dropdown-menu {
+        width: 450px;
+        height: 400px;
+        margin: 30px 40px;
+        outline: none;
+        overflow: hidden;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        gap: 25px;
+        right: 0.0.1px;
+    }
+
+    .dropdown-menu .hover_btn {
+        width: 300px;
+    }
+
+    .main_content {
+        margin: auto;
+        top: 530px;
+        max-width: 100%;
+        height: auto;
+        padding: 8px;
+    }
+}
+
+@media screen and (max-width: 768px) {
+   
+    .main_page {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .dropdown-menu {
+        width: 350px;
+        height: 400px;
+        margin: 30px 40px;
+        outline: none;
+        overflow: hidden;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        gap: 25px;
+    }
+
+    .dropdown-menu .hover_btn {
+        width: 300px;
+    }
+
+}
+
+@media screen and (max-width: 576px) {
+    .dropdown-menu {
+        display: flex;
+        width: 330px;
+        height: auto;
+        margin: 0 auto;
+        margin-top: 15px;
+    }
+
+    .grid {
+        display: flex;
+        flex-direction: column;
+        gap: 20px;
+    }
+    .card {
+        width: 400px;
+    }
+}

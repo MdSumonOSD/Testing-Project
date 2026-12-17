@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.css" integrity="sha512-x9WwyMYBnlXMNQ6kQ/Lyzu1NqIhLQKL5Oq6xByfXuRj7s9CskyCbLv/1IjqzJmXwFXWr0ov6jBV7Qbc0hh9nHg==" crossorigin="anonymous" referrerpolicy="no-referrer">
+    <link rel="stylesheet" href="style.css">
+    <title>Tesla lining Peace</title>
+    <link rel="stylesheet" href="responsive.css">
+    <link rel="icon" href="favicon.png" type="head icon">
+</head>
+<body>
+    <header>
+        <div class="navbar">
+            <div class="logo">
+                <a href="#">cheack more</a>
+            </div>
+            <div class="navbar__link">
+                <ul class="link">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="card.html">About</a></li>
+                    <li><a href="services.html">Services</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </div>
+            <div class="navbar__btn">
+                <a class="btn" href="#">Get Started</a>
+            </div>
+            <div class="navbar__icon">
+                <i class="fa-solid fa-bars"></i>
+            </div>
+        </div>
+
+        <div class="dropdown-menu">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="card.html">About</a></li>
+            <li><a href="services.html">Services</a></li>
+            <li><a href="contact.html">Contact</a></li>
+            <li><a class="hover_btn navbar__btn btn" href="#">Get Started</a></li>
+        </div>
+    </header>
+
+    <section>
+        <div class="main_content">
+            <h1>World Famous Abdul Qadir Jilani</h1>
+            <span class="main_span"></span>
+            <p>A long time ago, a young boy named Abdul Qadir set out from his village to study in Baghdad. Before he left, his mother sewed forty gold coins into his coat and made him promise one thing "My son, never lie, no matter what"
+
+            On the road, a group of robbers stopped the caravan. One of them looked at the boy and asked, "Do you have anything valuable?"
+
+            "Yes" Abdul Qadir said. "Forty gold coins, sewn into my coat"
+
+            The robber laughed, thinking he was joking, and walked away. A second robber asked the same question and got the same answer. Finally the boy was taken to the robber chief, who asked again. Abdul Qadir gave the same answer.
+
+            The chief ripped open the coat and found the coins. "Why would you tell us?" he asked, stunned.
+
+            "My mother made me promise never to lie" the boy said. "I won't break my promise to her, or my duty to Allah"
+
+            The chief began to cry. "You are afraid to break a promise to your mother, and I have not feared breaking my promise to Allah for years" He returned everything to the caravan and gave up robbery that day.
+
+            Abdul Qadir grew up to become the renowned scholar Sheikh Abdul Qadir Jilani.</p>
+            <h2>I love the Prophet peace be upon him</h2>
+            <div class="navbar__btn">
+                <a class="btn" href="#">loren more</a>
+            </div>
+        </div>
+    </section>
+
+    <script>
+        const toggleBtn = document.querySelector('.navbar__icon')
+        const toggleBtnIcon = document.querySelector('.navbar__icon i')
+        const dropDownMenu = document.querySelector('.dropdown_menu')
+
+        toggleBtn.onclick = function () {
+            dropDownMenu.classList.navbar__icon('open');
+            const iOpen = dropDownMenu.classList.contains('open');
+
+            toggleBtnIcon.classList = isOpen
+            ? 'fa-solid fa-xmark'
+            : 'fa-solid fa-bars'
+        }
+    </script>
+</body>
+</html>
